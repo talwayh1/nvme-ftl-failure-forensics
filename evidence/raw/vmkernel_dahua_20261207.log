@@ -1,0 +1,424 @@
+2026-12-06T23:54:31.789Z In(182) vmkernel: cpu9:2097716)NVMEDEV:5165 Set name of ns 1 to t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:31.794Z In(182) vmkernel: cpu16:2097432)HPP: HppCreateDevice:3096: Created logical device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8'.
+2026-12-06T23:54:31.794Z In(182) vmkernel: cpu16:2097432)HPP: HppClaimPath:3973: Added path 'vmhba1:C0:T0:L0' to logical device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8'. Total Path Count 1
+2026-12-06T23:54:31.794Z In(182) vmkernel: cpu20:2097660)HPP: HppRegisterDevice:3384: Registering logical device with uid 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8'.
+2026-12-06T23:54:31.794Z In(182) vmkernel: cpu20:2097660)ScsiDevice: 4467: Computing hash based VML id on the string 'NVMe    Dahua C900 PLUS M.2 2280 NVMe 1TB SSD   33980900009743A8' for the device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:31.794Z In(182) vmkernel: cpu20:2097660)ScsiDeviceIO: 10321: QErr is correctly set to 0x0 for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. 
+2026-12-06T23:54:31.794Z Wa(180) vmkwarning: cpu20:2097660)WARNING: NvmeScsi: 196: SCSI opcode 0x1a (0x45b8c2cf3580) on path vmhba1:C0:T0:L0 to namespace t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8 failed with NVMe error status: 0x2
+2026-12-06T23:54:31.794Z Wa(180) vmkwarning: cpu25:2097222)WARNING: ScsiDeviceIO: 4422: ModeSense 0x1a request failed - blocking page:0x1c subpage:0x2 t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:31.794Z In(182) vmkernel: cpu20:2097660)ScsiDeviceIO: 10828: Could not detect setting of sitpua for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Error Not supported. 
+2026-12-06T23:54:31.795Z In(182) vmkernel: cpu20:2097660)ScsiDevice: 4900: Successfully registered device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" from plugin "HPP" of type 0
+2026-12-06T23:54:35.803Z Wa(180) vmkwarning: cpu16:2097226)WARNING: HPP: HppThrottleLogForDevice:1133: Cmd 0x9e (0x45b8c2cb1380, 0) to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" on path "vmhba1:C0:T0:L0" Failed:
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:36.283Z Wa(180) vmkwarning: cpu29:2097424)WARNING: HPP: HppDeviceUpdateState:5234: Device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8' is changing to 'APD' from 'on'.
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu29:2097424)StorageDevice: 4395: No Handlers registered! (t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8)!
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu29:2097424)ScsiDevice: 5680: Device state of t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8 set to APD_START; token num:1
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu29:2097424)StorageApdHandler: 1191: APD start for 0x4306383e5cc0 [t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8]
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu6:2097422)StorageApdHandler: 408: APD start event for 0x4306383e5cc0 [t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8]
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:36.283Z In(182) vmkernel: cpu6:2097422)StorageApdHandlerEv: 106: Device or filesystem with identifier [t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8] has entered the All Paths Down state.
+2026-12-06T23:54:37.283Z In(182) vmkernel: cpu15:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:37.283Z In(182) vmkernel: cpu15:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:37.283Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:38.283Z In(182) vmkernel: cpu15:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:38.283Z In(182) vmkernel: cpu15:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:38.283Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:39.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:39.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:39.285Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:40.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:40.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:40.285Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:41.284Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:41.284Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:41.284Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:42.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:42.285Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:42.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:43.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:43.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:43.285Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:44.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:44.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:44.285Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:45.283Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:45.283Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:45.283Z In(182) vmkernel: cpu11:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:46.283Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:46.283Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:46.283Z In(182) vmkernel: cpu20:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:47.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:47.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:47.285Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:48.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:48.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:48.285Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:49.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:49.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:49.285Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:50.283Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:50.284Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:50.284Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:51.283Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:51.283Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:51.283Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:52.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:52.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:52.285Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:53.283Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:53.283Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:53.283Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:54.283Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:54.283Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:54.283Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:55.285Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:55.285Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:55.285Z In(182) vmkernel: cpu13:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:56.283Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:56.283Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:56.283Z In(182) vmkernel: cpu15:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:57.285Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:57.285Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:57.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:58.285Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:58.285Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:58.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:54:59.285Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:54:59.285Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:54:59.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:00.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:00.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:00.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:01.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:01.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:01.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:02.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:02.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:02.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:03.285Z In(182) vmkernel: cpu7:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:03.285Z In(182) vmkernel: cpu7:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:03.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:04.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:04.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:04.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:05.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:05.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:05.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:06.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:06.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:06.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:07.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:07.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:07.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:08.284Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:08.284Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:08.284Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:09.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:09.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:09.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:10.283Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:10.283Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:10.283Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:11.285Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:11.285Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:11.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:12.283Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:12.283Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:12.283Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:13.285Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:13.285Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:13.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:14.285Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:14.285Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:14.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:15.285Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:15.285Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:15.285Z In(182) vmkernel: cpu19:2097659)HPP: HppAttemptFailoverRequest:1389: Re-issuing first command for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" (NO_CONNECT_ON_APD = CLEAR) failoverState=2 blocked=1
+2026-12-06T23:55:15.803Z In(182) vmkernel: cpu11:2097450)ScsiDeviceIO: 4516: Cmd(0x45b8c2cb1380) 0x9e, cmdId.initiator=0x4306383e9460 CmdSN 0xdfd from world 0 to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" failed H:0x5 D:0x0 P:0x0 . Cmd
+2026-12-06T23:55:15.803Z In(182) vmkernel: cpu6:2097213)ScsiDeviceIO: 4479: Cmd(0x45b8ffca0dc0) 0x12, CmdSN 0xe02 from world 0 to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" failed H:0x0 D:0x0 P:0x4  
+2026-12-06T23:55:16.219Z In(182) vmkernel: cpu11:2097203)ScsiDeviceIO: 4516: Cmd(0x45b8ffca0dc0) 0x12, cmdId.initiator=0x430638373670 CmdSN 0xe02 from world 0 to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" failed H:0x5 D:0x0 P:0x0 . Cmd
+2026-12-06T23:55:16.285Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:16.285Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:16.285Z Wa(180) vmkwarning: cpu19:2097659)WARNING: HPP: HppAttemptFailoverRequest:1380: Retry world restore device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" - no more commands to retry
+2026-12-06T23:55:17.284Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:17.284Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:17.285Z Wa(180) vmkwarning: cpu15:2097431)WARNING: HPP: HppUnclaimPath:4041: Cannot unclaim path 'vmhba1:C0:T0:L0': device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8' is open.
+2026-12-06T23:55:18.283Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:18.283Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:19.283Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:19.283Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:20.285Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:20.285Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:21.285Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:21.285Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:22.285Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:22.285Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:23.284Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:23.284Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:24.284Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:24.284Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:25.285Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:25.285Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:26.285Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:26.285Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:27.285Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:27.285Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:28.283Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:28.283Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:29.283Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:29.283Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:30.284Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:30.284Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:31.283Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:31.283Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:32.283Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:32.283Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:33.285Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:33.285Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:34.283Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:34.283Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:35.283Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:35.283Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:36.283Z In(182) vmkernel: cpu28:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:36.283Z In(182) vmkernel: cpu28:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:37.285Z In(182) vmkernel: cpu28:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:37.285Z In(182) vmkernel: cpu28:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:38.284Z In(182) vmkernel: cpu28:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:38.284Z In(182) vmkernel: cpu28:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:39.285Z In(182) vmkernel: cpu28:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:39.285Z In(182) vmkernel: cpu28:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:40.284Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:40.284Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:41.285Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:41.285Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:42.283Z In(182) vmkernel: cpu11:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:42.283Z In(182) vmkernel: cpu11:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:43.283Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:43.283Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:44.285Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:44.285Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:45.285Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:45.285Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:46.283Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:46.283Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:47.284Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:47.284Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:48.284Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:48.284Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:49.284Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:49.284Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:50.285Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:50.285Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:51.285Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:51.285Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:52.284Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:52.284Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:53.283Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:53.283Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:54.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:54.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:55.285Z In(182) vmkernel: cpu19:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:55.285Z In(182) vmkernel: cpu19:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:55.805Z In(182) vmkernel: cpu11:2097450)ScsiDeviceIO: 4516: Cmd(0x45b8c2cb1380) 0x25, cmdId.initiator=0x4306383398e0 CmdSN 0xe09 from world 0 to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" failed H:0x5 D:0x0 P:0x0 . Cmd
+2026-12-06T23:55:56.285Z In(182) vmkernel: cpu19:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:56.285Z In(182) vmkernel: cpu19:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:57.284Z In(182) vmkernel: cpu19:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:57.284Z In(182) vmkernel: cpu19:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:58.283Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:58.283Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:55:59.284Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:55:59.284Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:00.283Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:00.283Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:01.284Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:01.284Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:02.283Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:02.283Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:03.285Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:03.285Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:04.285Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:04.285Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:05.285Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:05.285Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:06.285Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:06.285Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:07.285Z In(182) vmkernel: cpu31:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:07.285Z In(182) vmkernel: cpu31:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:08.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:08.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:09.285Z In(182) vmkernel: cpu20:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:09.285Z In(182) vmkernel: cpu20:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:10.285Z In(182) vmkernel: cpu20:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:10.285Z In(182) vmkernel: cpu20:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:11.283Z In(182) vmkernel: cpu20:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:11.283Z In(182) vmkernel: cpu20:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:12.285Z In(182) vmkernel: cpu20:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:12.285Z In(182) vmkernel: cpu20:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:13.285Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:13.285Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:14.285Z In(182) vmkernel: cpu16:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:14.285Z In(182) vmkernel: cpu16:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:15.285Z In(182) vmkernel: cpu1:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:15.285Z In(182) vmkernel: cpu1:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:16.285Z In(182) vmkernel: cpu1:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:16.285Z In(182) vmkernel: cpu1:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:17.285Z Wa(180) vmkwarning: cpu10:2097430)WARNING: HPP: HppUnclaimPath:4041: Cannot unclaim path 'vmhba1:C0:T0:L0': device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8' is open.
+2026-12-06T23:56:17.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:17.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:18.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:18.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:19.285Z In(182) vmkernel: cpu27:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:19.285Z In(182) vmkernel: cpu27:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:20.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:20.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:21.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:21.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:22.283Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:22.283Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:23.284Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:23.284Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:24.285Z In(182) vmkernel: cpu7:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:24.285Z In(182) vmkernel: cpu7:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:25.285Z In(182) vmkernel: cpu7:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:25.285Z In(182) vmkernel: cpu7:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:26.285Z In(182) vmkernel: cpu7:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:26.285Z In(182) vmkernel: cpu7:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:27.285Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:27.285Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:28.283Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:28.283Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:29.285Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:29.285Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:30.284Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:30.284Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:31.283Z In(182) vmkernel: cpu28:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:31.284Z In(182) vmkernel: cpu28:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:32.285Z In(182) vmkernel: cpu28:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:32.285Z In(182) vmkernel: cpu28:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:33.285Z In(182) vmkernel: cpu13:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:33.285Z In(182) vmkernel: cpu13:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:34.285Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:34.285Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:35.283Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:35.283Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:35.807Z In(182) vmkernel: cpu11:2097450)ScsiDeviceIO: 4516: Cmd(0x45b8c2cb1380) 0x1a, cmdId.initiator=0x430638373670 CmdSN 0xe26 from world 0 to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" failed H:0x5 D:0x0 P:0x0 . Cmd
+2026-12-06T23:56:35.807Z Wa(180) vmkwarning: cpu24:2099526)WARNING: ScsiDeviceIO: 12814: READ CAPACITY on device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" from Plugin "HPP" failed. I/O error
+2026-12-06T23:56:36.285Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:36.285Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:37.285Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:37.285Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:38.285Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:38.285Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:39.285Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:39.285Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:40.285Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:40.285Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:41.284Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:41.284Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:42.284Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:42.284Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:43.285Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:43.285Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:44.284Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:44.284Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:45.284Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:45.284Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:46.283Z In(182) vmkernel: cpu29:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:46.283Z In(182) vmkernel: cpu29:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:47.284Z In(182) vmkernel: cpu18:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:47.284Z In(182) vmkernel: cpu18:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:48.285Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:48.285Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:49.285Z In(182) vmkernel: cpu8:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:49.285Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:50.284Z In(182) vmkernel: cpu4:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:50.284Z In(182) vmkernel: cpu4:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:51.285Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:51.285Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:52.285Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:52.285Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:53.285Z In(182) vmkernel: cpu24:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:53.285Z In(182) vmkernel: cpu24:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:54.285Z In(182) vmkernel: cpu24:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:54.285Z In(182) vmkernel: cpu24:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:55.283Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:55.283Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:56.285Z In(182) vmkernel: cpu6:2097422)StorageDevice: 4395: No Handlers registered! (t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8)!
+2026-12-06T23:56:56.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:56.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:56.285Z In(182) vmkernel: cpu6:2097422)StorageApdHandler: 606: APD timeout event for 0x4306383e5cc0 [t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8]
+2026-12-06T23:56:56.285Z In(182) vmkernel: cpu6:2097422)StorageApdHandlerEv: 120: Device or filesystem with identifier [t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8] has entered the All Paths Down Timeout state after being in the All Paths Down st$
+2026-12-06T23:56:57.285Z In(182) vmkernel: cpu19:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:57.285Z In(182) vmkernel: cpu19:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:58.285Z In(182) vmkernel: cpu19:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:58.285Z In(182) vmkernel: cpu19:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:56:59.284Z In(182) vmkernel: cpu19:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:56:59.284Z In(182) vmkernel: cpu19:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:00.285Z In(182) vmkernel: cpu6:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:00.285Z In(182) vmkernel: cpu6:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:01.285Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:01.285Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:02.285Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:02.285Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:03.285Z In(182) vmkernel: cpu3:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:03.285Z In(182) vmkernel: cpu3:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:04.285Z In(182) vmkernel: cpu15:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:04.285Z In(182) vmkernel: cpu15:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:05.285Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:05.285Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:06.285Z In(182) vmkernel: cpu23:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:06.285Z In(182) vmkernel: cpu23:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:07.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:07.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:08.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:08.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:09.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:09.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:10.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:10.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:11.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:11.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:12.283Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:12.283Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:13.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:13.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:14.285Z In(182) vmkernel: cpu2:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:14.285Z In(182) vmkernel: cpu2:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:15.284Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:15.284Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:15.809Z In(182) vmkernel: cpu11:2097450)ScsiDeviceIO: 4516: Cmd(0x45b8ffcda5c0) 0x35, cmdId.initiator=0x4306383e9460 CmdSN 0xe27 from world 0 to dev "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" failed H:0x5 D:0x0 P:0x0 . Cmd
+2026-12-06T23:57:15.809Z In(182) vmkernel: cpu2:2097418)ScsiDevice: 606: Could not flush cache of local device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Failure
+2026-12-06T23:57:16.285Z In(182) vmkernel: cpu0:2097424)HPP: HppIsDeviceAPD:5183: APD detected for HPP device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8".
+2026-12-06T23:57:16.285Z In(182) vmkernel: cpu0:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5269: Failed to Unregister 'REPORTED LUNS DATA CHANGED' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5279: Failed to Unregister 'MODE PARAMETERS CHANGED' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5289: Failed to Unregister 'CAPACITY DATA HAS CHANGED' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5299: Failed to Unregister 'ASYMMETRIC ACCESS STATE CHANGED' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5309: Failed to Unregister 'INQUIRY PARAMETERS CHANGED' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5319: Failed to register for 'TARGET MICRO CODE CHANGED' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.285Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5329: Failed to Unregister 'POWER ON RESET' unit attention for device:t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Reason: Not found
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)ScsiDevice: 5401: Unregistered device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8' [0x4306383f42c0]
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)LVM: 6208: Could not open device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8:1, vol [6a9dc2dd-2eb0248b-63d6-48df3727b84c, 6a9dc2dd-2eb0248b-63d6-48df3727b84c, 1]: No such target on adapter
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)LVM: 6208: Could not open device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8:1, vol [6a9dc2dd-2eb0248b-63d6-48df3727b84c, 6a9dc2dd-2eb0248b-63d6-48df3727b84c, 1]: No such target on adapter
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)LVM: 6208: Could not open device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8:1, vol [6a9dc2dd-2eb0248b-63d6-48df3727b84c, 6a9dc2dd-2eb0248b-63d6-48df3727b84c, 1]: No such target on adapter
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)LVM: 6208: Could not open device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8:1, vol [6a9dc2dd-2eb0248b-63d6-48df3727b84c, 6a9dc2dd-2eb0248b-63d6-48df3727b84c, 1]: No such target on adapter
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)LVM: 6208: Could not open device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8:1, vol [6a9dc2dd-2eb0248b-63d6-48df3727b84c, 6a9dc2dd-2eb0248b-63d6-48df3727b84c, 1]: No such target on adapter
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)LVM: 14150: Deleting device <t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8:1>dev OpenCount: 0, postRescan: False
+2026-12-06T23:57:17.286Z In(182) vmkernel: cpu8:2097429)StorageApdHandler: 1051: Freeing APD handle 0x4306383e5cc0 [t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8]
+2026-12-07T01:23:36.676Z In(182) vmkernel: cpu30:2097716)NVMEDEV:5165 Set name of ns 1 to t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:23:39.714Z In(182) vmkernel: cpu30:2097567)HPP: HppCreateDevice:3096: Created logical device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8'.
+2026-12-07T01:23:39.714Z In(182) vmkernel: cpu30:2097567)HPP: HppClaimPath:3973: Added path 'vmhba1:C0:T0:L0' to logical device 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8'. Total Path Count 1
+2026-12-07T01:23:39.779Z In(182) vmkernel: cpu16:2097659)HPP: HppRegisterDevice:3384: Registering logical device with uid 't10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8'.
+2026-12-07T01:23:39.780Z In(182) vmkernel: cpu2:2097659)ScsiDevice: 4467: Computing hash based VML id on the string 'NVMe    Dahua C900 PLUS M.2 2280 NVMe 1TB SSD   33980900009743A8' for the device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:23:39.780Z In(182) vmkernel: cpu6:2097659)ScsiDeviceIO: 10321: QErr is correctly set to 0x0 for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. 
+2026-12-07T01:23:39.780Z Wa(180) vmkwarning: cpu6:2097659)WARNING: NvmeScsi: 196: SCSI opcode 0x1a (0x45b8c2ffa880) on path vmhba1:C0:T0:L0 to namespace t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8 failed with NVMe error status: 0x2
+2026-12-07T01:23:39.780Z Wa(180) vmkwarning: cpu0:2097208)WARNING: ScsiDeviceIO: 4422: ModeSense 0x1a request failed - blocking page:0x1c subpage:0x2 t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:23:39.780Z In(182) vmkernel: cpu6:2097659)ScsiDeviceIO: 10828: Could not detect setting of sitpua for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8. Error Not supported. 
+2026-12-07T01:23:39.781Z In(182) vmkernel: cpu6:2097659)ScsiDevice: 4900: Successfully registered device "t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8" from plugin "HPP" of type 0
+2026-12-07T01:28:12.287Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:33:12.286Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:38:12.284Z In(182) vmkernel: cpu17:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:43:12.284Z In(182) vmkernel: cpu5:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:48:12.286Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
+2026-12-07T01:53:12.286Z In(182) vmkernel: cpu8:2097424)StorageDevice: 8763: End path evaluation for device t10.NVMe____Dahua_C900_PLUS_M.2_2280_NVMe_1TB_SSD___33980900009743A8
