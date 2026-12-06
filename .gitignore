@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 扫描输出（可能含设备序列号等本地信息）
+scan_*.json
+smart_*.txt
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 固件/二进制 —— 本仓库不收录
+*.bin
+*.fw
+*.img
