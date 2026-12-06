@@ -10,6 +10,9 @@ scan_*.json
 smart_*.txt
 *.log
 
+# 但证据目录下的原始日志是要公开的举证材料，必须放行
+!evidence/raw/*.log
+
 # 编辑器
 .vscode/
 .idea/
